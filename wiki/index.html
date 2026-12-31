@@ -2,12 +2,17 @@
 <html lang="en">
 <head>
 <meta name="theme-color" content="#070c18">
+<link rel="apple-touch-icon" href="/static/icon-192.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>akash-dash · Wiki</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../app.css">
+<link rel="stylesheet" href="/static/app.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'none'; form-action 'none'; base-uri 'none'">
+<script src="/sample.js"></script>
+<script src="/static/shared.js" defer></script>
+<script src="/static/wiki.js" defer></script>
 </head>
 <body>
   <div class="backdrop" aria-hidden="true">
@@ -113,37 +118,33 @@
   </div>
 
     <nav class="nav-rail" aria-label="Pages">
-    <a class="nav-btn" href="../" aria-label="Home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-7v-7h-4v7H3z"/></svg><span class="rail-label" aria-hidden="true">Home</span></a>
-    <a class="nav-btn" href="../projects/" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3z"/></svg><span class="rail-label" aria-hidden="true">Projects</span></a>
-    <a class="nav-btn" href="../threads/" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><span class="rail-label" aria-hidden="true">Threads</span></a>
-    <a class="nav-btn active" href="../wiki/" aria-current="page" aria-label="Wiki" title="Wiki"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg><span class="rail-label" aria-hidden="true">Wiki</span></a>
-    <a class="nav-btn" href="../server/" aria-label="Server" title="Server"><svg viewBox="0 0 24 24"><path d="M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1"/></svg><span class="rail-label" aria-hidden="true">Server</span></a>
-    <a class="nav-btn" href="../lights/" aria-label="Lights" title="Lights"><svg viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg><span class="rail-label" aria-hidden="true">Lights</span></a>
-    <a class="nav-btn" href="../links/" aria-label="Links" title="Links"><svg viewBox="0 0 24 24"><path d="M10 14l4-4M8 10l-4 4a4 4 0 0 0 6 6l4-4M16 14l4-4a4 4 0 0 0-6-6l-4 4"/></svg><span class="rail-label" aria-hidden="true">Links</span></a>
-    <a class="nav-btn" href="../terminal/" aria-label="Terminal" title="Terminal"><svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M13 18h7"/></svg><span class="rail-label" aria-hidden="true">Terminal</span></a>
+    <a class="nav-btn" href="/">Home</a>
+    <a class="nav-btn" href="/projects">Projects</a>
+    <a class="nav-btn" href="/threads">Threads</a>
+    <a class="nav-btn" href="/wiki" aria-current="page">Wiki</a>
+    <a class="nav-btn" href="/server">Server</a>
+    <a class="nav-btn" href="/lights">Lights</a>
+    <a class="nav-btn" href="/links">Links</a>
+    <a class="nav-btn" href="/terminal">Terminal</a>
     </nav>
 
 <header class="tabbar">
-  <a class="brand" href="../">akash-dash</a>
-  <span id="sys" class="sys" role="status"><span class="dot6 ok"></span><span>Sample data</span></span>
+  <a class="brand" href="/">akash-dash</a>
+  <span id="sample" class="caps" style="align-self:center" title="Sample data only. Changes are disabled.">SAMPLE DATA</span><span id="sys" class="sys" role="status" title="from /api/status"><span class="dot6"></span><span>checking</span></span>
 </header>
 
-<main class="srv ">
-  <h1>Wiki</h1>
-  <ul class="wrecent">
-    <li><a href="#tides">Reading the tide chart</a><span class="wdate">Jun 17</span><span class="wsum">How Tide Atlas handles crossings that span midnight.</span></li>
-    <li><strong>Field notebook index</strong><span class="wdate">Jun 15</span><span class="wsum">Place names and page numbers for the spring survey.</span></li>
-    <li><strong>Packing day checklist</strong><span class="wdate">Jun 12</span><span class="wsum">From the first label to the final parcel count.</span></li>
-  </ul>
-  <article class="spanel prose" id="tides">
-    <h2>Reading the tide chart</h2>
-    <p>Each dot marks a prediction for the selected harbour. The shaded band shows the hours between sunset and sunrise. A curve that crosses midnight continues on the next day’s chart.</p>
-    <h3>Keep the date with the time</h3>
-    <p>Store both ends of a window as local timestamps with an offset. These two readings are only forty minutes apart.</p>
-    <pre><code>start = "2026-06-17T23:45:00-07:00"
-end   = "2026-06-18T00:25:00-07:00"</code></pre>
-  </article>
-</main>
-<footer class="muted" id="build-version">Sample data · <a href="../old/">Previous demo</a></footer>
+<div class="wiki">
+  <nav class="wrail" aria-label="Wiki pages">
+    <label class="search">
+      <span class="sr-only">Search wiki</span>
+      <input id="wq" type="search" placeholder="Search wiki…" autocomplete="off" spellcheck="false">
+      <kbd aria-hidden="true">/</kbd>
+    </label>
+    <div class="caps" id="wcount" aria-live="polite"></div>
+    <div id="wgroups"><section class="wgroup"><h2 class="caps wgroup-head">Concepts <span class="n">8</span></h2><ul class="wlist"><li><a class="wrow" href="/wiki/note-7" data-slug="note-7"><span class="wrow-t">Daybreak</span><span class="wrow-s">Schedule a sunrise walk.</span></a></li><li><a class="wrow" href="/wiki/note-0" data-slug="note-0"><span class="wrow-t">Field Notes</span><span class="wrow-s">Map wildflower sightings along the trail.</span></a></li><li><a class="wrow" href="/wiki/note-6" data-slug="note-6"><span class="wrow-t">Ink Cabinet</span><span class="wrow-s">Catalogue pigment samples.</span></a></li><li><a class="wrow" href="/wiki/note-2" data-slug="note-2"><span class="wrow-t">Orbit Atlas</span><span class="wrow-s">Track the evening sky.</span></a></li><li><a class="wrow" href="/wiki/note-3" data-slug="note-3"><span class="wrow-t">Paper Trail</span><span class="wrow-s">Index scanned notebooks.</span></a></li><li><a class="wrow" href="/wiki/note-5" data-slug="note-5"><span class="wrow-t">River Watch</span><span class="wrow-s">Chart seasonal water levels.</span></a></li><li><a class="wrow" href="/wiki/note-4" data-slug="note-4"><span class="wrow-t">Sound Garden</span><span class="wrow-s">Arrange ambient recordings.</span></a></li><li><a class="wrow" href="/wiki/note-1" data-slug="note-1"><span class="wrow-t">Tide Table</span><span class="wrow-s">Forecast the next low tide.</span></a></li></ul></section></div>
+    <section id="wtext" class="wgroup" hidden><h2 class="caps wgroup-head">In text <span class="n"></span></h2><ul class="wlist"></ul></section>
+  </nav>
+  <main class="warticle"><article><p class="caps wiki-count">8 pages · read from ~/studio/archives/north-coast/field-notes</p><h2 class="caps wsub">Recently updated</h2><ul class="wrecent"><li><a href="/wiki/note-1">Tide Table</a><time class="wdate">2026-12-31</time><span class="wsum">Forecast the next low tide.</span></li><li><a href="/wiki/note-4">Sound Garden</a><time class="wdate">2026-12-31</time><span class="wsum">Arrange ambient recordings.</span></li><li><a href="/wiki/note-5">River Watch</a><time class="wdate">2026-12-31</time><span class="wsum">Chart seasonal water levels.</span></li><li><a href="/wiki/note-3">Paper Trail</a><time class="wdate">2026-12-31</time><span class="wsum">Index scanned notebooks.</span></li><li><a href="/wiki/note-2">Orbit Atlas</a><time class="wdate">2026-12-31</time><span class="wsum">Track the evening sky.</span></li><li><a href="/wiki/note-6">Ink Cabinet</a><time class="wdate">2026-12-31</time><span class="wsum">Catalogue pigment samples.</span></li></ul></article></main>
+</div>
 </body>
 </html>

@@ -1,0 +1,73 @@
+{
+  "lanes": [
+    {
+      "label": "Design",
+      "items": [
+        {
+          "title": "Map wildflower sightings along the trail",
+          "source": "Field Notes",
+          "link": "/wiki/note-0",
+          "age": "1h"
+        },
+        {
+          "title": "Forecast the next low tide",
+          "source": "Tide Table",
+          "link": "/wiki/note-1",
+          "age": "2h"
+        }
+      ]
+    },
+    {
+      "label": "Science",
+      "items": [
+        {
+          "title": "Track the evening sky",
+          "source": "Orbit Atlas",
+          "link": "/wiki/note-2",
+          "age": "3h"
+        },
+        {
+          "title": "Index scanned notebooks",
+          "source": "Paper Trail",
+          "link": "/wiki/note-3",
+          "age": "4h"
+        }
+      ]
+    },
+    {
+      "label": "Culture",
+      "items": [
+        {
+          "title": "Arrange ambient recordings",
+          "source": "Sound Garden",
+          "link": "/wiki/note-4",
+          "age": "5h"
+        },
+        {
+          "title": "Chart seasonal water levels",
+          "source": "River Watch",
+          "link": "/wiki/note-5",
+          "age": "6h"
+        }
+      ]
+    },
+    {
+      "label": "Outdoors",
+      "items": [
+        {
+          "title": "Catalogue pigment samples",
+          "source": "Ink Cabinet",
+          "link": "/wiki/note-6",
+          "age": "7h"
+        },
+        {
+          "title": "Schedule a sunrise walk",
+          "source": "Daybreak",
+          "link": "/wiki/note-7",
+          "age": "8h"
+        }
+      ]
+    }
+  ],
+  "errors": {}
+}

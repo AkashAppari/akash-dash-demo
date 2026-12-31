@@ -2,12 +2,17 @@
 <html lang="en">
 <head>
 <meta name="theme-color" content="#070c18">
+<link rel="apple-touch-icon" href="/static/icon-192.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>akash-dash · Server</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../app.css">
+<link rel="stylesheet" href="/static/app.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'none'; form-action 'none'; base-uri 'none'">
+<script src="/sample.js"></script>
+<script src="/static/shared.js" defer></script>
+<script src="/static/server.js" defer></script>
 </head>
 <body>
   <div class="backdrop" aria-hidden="true">
@@ -113,19 +118,19 @@
   </div>
 
     <nav class="nav-rail" aria-label="Pages">
-    <a class="nav-btn" href="../" aria-label="Home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-7v-7h-4v7H3z"/></svg><span class="rail-label" aria-hidden="true">Home</span></a>
-    <a class="nav-btn" href="../projects/" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3z"/></svg><span class="rail-label" aria-hidden="true">Projects</span></a>
-    <a class="nav-btn" href="../threads/" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><span class="rail-label" aria-hidden="true">Threads</span></a>
-    <a class="nav-btn" href="../wiki/" aria-label="Wiki" title="Wiki"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg><span class="rail-label" aria-hidden="true">Wiki</span></a>
-    <a class="nav-btn active" href="../server/" aria-current="page" aria-label="Server" title="Server"><svg viewBox="0 0 24 24"><path d="M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1"/></svg><span class="rail-label" aria-hidden="true">Server</span></a>
-    <a class="nav-btn" href="../lights/" aria-label="Lights" title="Lights"><svg viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg><span class="rail-label" aria-hidden="true">Lights</span></a>
-    <a class="nav-btn" href="../links/" aria-label="Links" title="Links"><svg viewBox="0 0 24 24"><path d="M10 14l4-4M8 10l-4 4a4 4 0 0 0 6 6l4-4M16 14l4-4a4 4 0 0 0-6-6l-4 4"/></svg><span class="rail-label" aria-hidden="true">Links</span></a>
-    <a class="nav-btn" href="../terminal/" aria-label="Terminal" title="Terminal"><svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M13 18h7"/></svg><span class="rail-label" aria-hidden="true">Terminal</span></a>
+    <a class="nav-btn" href="/">Home</a>
+    <a class="nav-btn" href="/projects">Projects</a>
+    <a class="nav-btn" href="/threads">Threads</a>
+    <a class="nav-btn" href="/wiki">Wiki</a>
+    <a class="nav-btn" href="/server" aria-current="page">Server</a>
+    <a class="nav-btn" href="/lights">Lights</a>
+    <a class="nav-btn" href="/links">Links</a>
+    <a class="nav-btn" href="/terminal">Terminal</a>
     </nav>
 
 <header class="tabbar">
-  <a class="brand" href="../">akash-dash</a>
-  <span id="sys" class="sys" role="status"><span class="dot6 ok"></span><span>Sample data</span></span>
+  <a class="brand" href="/">akash-dash</a>
+  <span id="sample" class="caps" style="align-self:center" title="Sample data only. Changes are disabled.">SAMPLE DATA</span><span id="sys" class="sys" role="status" title="from /api/status"><span class="dot6"></span><span>checking</span></span>
 </header>
 
 <main class="srv" aria-label="Server">
@@ -133,60 +138,171 @@
     <h1>Hosts</h1>
     <div class="host-grid">
       <article class="project-card">
-        <svg class="tile-visual" viewBox="0 0 100 70" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M12 24h76v32H12z M22 40h5m8 0h5m28 0h10"/></svg>
-        <div class="card-info"><h2 class="project-name">Home lab</h2><p class="project-desc">Mini PC · Linux</p></div>
-        <p class="project-meta">Up 14 days<br>CPU · RAM · Disk<br>12% · 42% · 36%</p>
+        <img class="tile-visual" src="/static/device.svg" loading="lazy" width="112" height="74" alt="studio-node, an Intel NUC">
+        <div class="card-info">
+          <h2 class="project-name">studio-node <small>this host</small></h2>
+          <p class="project-desc">Ubuntu NUC · tailnet</p>
+        </div>
+        <p class="project-meta">no live telemetry</p>
+        <button data-host="studio" aria-pressed="true" aria-label="Show studio-node telemetry"></button>
       </article>
       <article class="project-card">
-        <svg class="tile-visual" viewBox="0 0 100 70" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M18 14h64v38H18z M10 52h80l-6 6H16z"/></svg>
-        <div class="card-info"><h2 class="project-name">Studio</h2><p class="project-desc">Laptop · macOS</p></div>
-        <p class="project-meta">Up 3 days<br>CPU · RAM · Disk<br>24% · 58% · 31%</p>
+        <img class="tile-visual" src="/static/device.svg" width="112" height="74" alt="sketchbook, a MacBook Pro 14-inch">
+        <div class="card-info">
+          <h2 class="project-name">sketchbook</h2>
+          <p class="project-desc">macOS · tailnet peer</p>
+        </div>
+        <p class="project-meta">no live telemetry</p>
       </article>
       <article class="project-card">
-        <svg class="tile-visual" viewBox="0 0 100 70" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M20 10h60v50H20z M32 20v30m12-30v30m12-30v30m12-30v30"/></svg>
-        <div class="card-info"><h2 class="project-name">Storage</h2><p class="project-desc">NAS · Linux</p></div>
-        <p class="project-meta">Up 36 days<br>CPU · RAM · Disk<br>6% · 22% · 65%</p>
+        <img class="tile-visual" src="/static/device.svg" width="112" height="74" alt="bench-pc, a Minisforum mini PC">
+        <div class="card-info">
+          <h2 class="project-name">bench-pc</h2>
+          <p class="project-desc">Windows · T3 build box</p>
+        </div>
+        <p class="project-meta">no live telemetry</p>
+        <button data-host="bench" aria-pressed="false" aria-label="Show bench-pc telemetry"></button>
       </article>
       <article class="project-card">
-        <svg class="tile-visual" viewBox="0 0 100 70" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M14 10h72v40H14z M50 50v10m-16 0h32"/></svg>
-        <div class="card-info"><h2 class="project-name">Workbench</h2><p class="project-desc">Desktop · Windows</p></div>
-        <p class="project-meta">Up 7 days<br>CPU · RAM · Disk<br>18% · 47% · 29%</p>
+        <img class="tile-visual" src="/static/device.svg" width="112" height="74" alt="travel-kit, an ASUS ROG Zephyrus M16">
+        <div class="card-info">
+          <h2 class="project-name">travel-kit</h2>
+          <p class="project-desc">Windows · ASUS ROG Zephyrus M16</p>
+        </div>
+        <p class="project-meta">no live telemetry</p>
       </article>
       <article class="project-card">
-        <svg class="tile-visual" viewBox="0 0 100 70" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M35 6h30v58H35z M46 57h8"/></svg>
-        <div class="card-info"><h2 class="project-name">Mobile</h2><p class="project-desc">Phone · Android</p></div>
-        <p class="project-meta">Up 5 days<br>CPU · RAM · Disk<br>8% · 39% · 51%</p>
+        <img class="tile-visual" src="/static/device.svg" loading="lazy" width="112" height="74" alt="pocket, an iPhone 15 Pro">
+        <div class="card-info">
+          <h2 class="project-name">pocket</h2>
+          <p class="project-desc">iOS · tailnet peer</p>
+        </div>
+        <p class="project-meta">no live telemetry</p>
       </article>
     </div>
   </section>
-  <section class="spanel">
-    <div class="panel-head"><h2 class="caps">Home lab · Telemetry</h2><span class="caps">Last 15 min</span></div>
-    <div class="sbig"><strong class="sval">12%</strong> CPU · 42 °C · 6.7 / 16 GB RAM</div>
-    <svg class="spark rx" viewBox="0 0 360 32" preserveAspectRatio="none" role="img" aria-label="CPU usage peaked at 34 percent">
-      <polyline points="0,27 12,24 24,25 36,19 48,22 60,14 72,23 84,25 96,21 108,22 120,10 132,19 144,18 156,24 168,20 180,22 192,4 204,15 216,16 228,23 240,21 252,24 264,20 276,13 288,15 300,22 312,24 324,20 336,21 348,19 360,22"/>
-    </svg>
+
+  <div role="group" aria-label="Host">
+    <button class="chip" data-host="studio" aria-pressed="true">studio-node</button>
+    <button class="chip" data-host="bench" aria-pressed="false">bench-pc</button>
+  </div>
+  <p id="srv-state" class="caps srv-state" role="status">loading /api/server</p>
+
+  <div class="srow srow-4">
+    <article class="spanel" data-panel="cpu">
+      <div class="panel-head"><h2 class="caps">CPU</h2><span class="caps stale"></span></div>
+      <div class="sbody">
+        <div class="sbig"><span class="sval" data-f="cpu-pct">—</span><span class="caps" data-f="cpu-since"></span></div>
+        <div class="cores" data-f="cores"></div>
+        <p class="sline"><span class="caps">LOAD</span> <span class="snum" data-f="load">—</span></p>
+        <p class="sline muted" data-f="cpu-model"></p>
+      </div>
+      <p class="err small" hidden></p>
+    </article>
+
+    <article class="spanel" data-panel="memory">
+      <div class="panel-head"><h2 class="caps">Memory</h2><span class="caps stale"></span></div>
+      <div class="sbody">
+        <div class="sbig"><span class="sval" data-f="mem-used">—</span><span class="caps" data-f="mem-total"></span></div>
+        <div class="bar"><span class="bar-fill" data-f="mem-bar"></span></div>
+        <p class="sline"><span class="caps">AVAILABLE</span> <span class="snum" data-f="mem-avail">—</span></p>
+        <div data-f="swap" hidden>
+          <p class="sline"><span class="caps">SWAP</span> <span class="snum" data-f="swap-text">—</span></p>
+          <div class="bar"><span class="bar-fill swap" data-f="swap-bar"></span></div>
+        </div>
+      </div>
+      <p class="err small" hidden></p>
+    </article>
+
+    <article class="spanel" data-panel="disk">
+      <div class="panel-head"><h2 class="caps">Disk</h2><span class="caps stale"></span></div>
+      <div class="sbody" data-f="disks"></div>
+      <p class="err small" hidden></p>
+    </article>
+
+    <article class="spanel" data-panel="net">
+      <div class="panel-head"><h2 class="caps">Network <span data-f="iface"></span></h2><span class="caps stale"></span></div>
+      <div class="sbody">
+        <div class="srate"><span class="caps">RX</span><span class="snum" data-f="rx">—</span></div>
+        <svg class="spark rx" data-f="rx-spark" viewBox="0 0 120 28" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="srate"><span class="caps">TX</span><span class="snum" data-f="tx">—</span></div>
+        <svg class="spark tx" data-f="tx-spark" viewBox="0 0 120 28" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <p class="sline caps" data-f="net-note"></p>
+      </div>
+      <p class="err small" hidden></p>
+    </article>
+  </div>
+
+  <div class="srow srow-4">
+    <article class="spanel" data-panel="thermal">
+      <div class="panel-head"><h2 class="caps">Thermal</h2><span class="caps stale"></span></div>
+      <div class="sbody">
+        <div data-f="thermal-chart" hidden>
+          <div class="srate"><span class="caps">package · 10 min</span><span data-f="thermal-current"></span></div>
+          <p class="snum" data-f="thermal-range"></p>
+          <svg class="spark thermal" data-f="thermal-spark" viewBox="0 0 120 28" preserveAspectRatio="none" aria-hidden="true"></svg>
+        </div>
+        <div class="sbody" data-f="zones"></div>
+      </div>
+      <p class="err small" hidden></p>
+    </article>
+
+    <article class="spanel" data-panel="pressure">
+      <div class="panel-head"><h2 class="caps">Pressure <span>· some avg10</span></h2><span class="caps stale"></span></div>
+      <div class="sbody" data-f="psi"></div>
+      <p class="err small" hidden></p>
+    </article>
+
+    <article class="spanel" data-panel="uptime">
+      <div class="panel-head"><h2 class="caps">Uptime</h2><span class="caps stale"></span></div>
+      <div class="sbody"><div class="sbig"><span class="sval" data-f="uptime">—</span></div></div>
+      <div class="sline caps" data-f="lights"></div>
+      <p class="err small" hidden></p>
+    </article>
+
+    <article class="spanel" data-panel="io">
+      <div class="panel-head"><h2 class="caps">IO <span data-f="io-dev"></span></h2><span class="caps stale"></span></div>
+      <div class="sbody">
+        <div class="srate"><span class="caps">READ</span><span class="snum" data-f="io-read">—</span></div>
+        <div class="srate"><span class="caps">WRITE</span><span class="snum" data-f="io-write">—</span></div>
+        <p class="sline caps" data-f="io-note"></p>
+      </div>
+      <p class="err small" hidden></p>
+    </article>
+  </div>
+
+  <div class="srow srow-2">
+    <article class="spanel" data-panel="top-cpu">
+      <div class="panel-head"><h2 class="caps">Top processes · by CPU <span>(% of all cores)</span></h2><span class="caps stale"></span></div>
+      <div class="sbody"><ol class="procs" data-f="top-cpu"></ol></div>
+      <p class="err small" hidden></p>
+    </article>
+    <article class="spanel" data-panel="top-mem">
+      <div class="panel-head"><h2 class="caps">Top processes · by memory <span>(% of RAM)</span></h2><span class="caps stale"></span></div>
+      <div class="sbody"><ol class="procs" data-f="top-mem"></ol></div>
+      <p class="err small" hidden></p>
+    </article>
+  </div>
+  <section class="spanel mesh" aria-labelledby="mesh-title">
+    <div class="panel-head"><h2 class="caps" id="mesh-title">Tailscale</h2><span class="small" data-f="mesh-count">—</span></div>
+    <div data-f="mesh-rows"></div>
+    <p class="err small" data-f="mesh-error" hidden></p>
+    <footer class="small">
+      <div>sampled every 10s · totals since tailscale started on this server</div>
+      <div>RTT measured by tailscale ping; idle peers may show no RTT yet</div>
+      <div>counters cover tailnet traffic only — LAN and local traffic is not included</div>
+    </footer>
   </section>
-  <section class="spanel mesh">
-    <h2 class="caps">Tailscale · Peers</h2>
-    <div class="mesh-row">
-      <strong>Studio</strong><span class="mesh-path direct">Direct</span>
-      <span>RTT 4 ms</span><span>Sent 128 MB</span><span>Received 356 MB</span>
-    </div>
-    <div class="mesh-row">
-      <strong>Storage</strong><span class="mesh-path direct">Direct</span>
-      <span>RTT 2 ms</span><span>Sent 512 MB</span><span>Received 148 MB</span>
-    </div>
-    <div class="mesh-row">
-      <strong>Mobile</strong><span class="mesh-path relay">Relay</span>
-      <span>RTT 68 ms</span><span>Sent 17 MB</span><span>Received 82 MB</span>
-    </div>
+  <section class="spanel mesh" aria-labelledby="ai-title">
+    <div class="panel-head"><h2 class="caps" id="ai-title">LOCAL AI</h2><span class="small">bench-pc</span></div>
+    <div data-f="ai-rows">Checking services…</div>
+    <footer class="small">sampled every 30s · models stay unloaded until something asks for one</footer>
   </section>
-  <section class="spanel">
-    <h2 class="caps">Local AI</h2>
-    <div class="mesh-row ai-row"><strong>Whisper STT</strong><span>Ready</span><span>Small · English</span><span>18 clips today</span></div>
-    <div class="mesh-row ai-row"><strong>LM Studio</strong><span>Ready</span><span>7B · 4-bit</span><span>32 tokens/s</span></div>
+  <section class="spanel mesh" data-f="diary" aria-labelledby="diary-title">
+    <div class="panel-head"><h2 class="caps" id="diary-title">Diary</h2><span class="caps stale" data-f="diary-stale"></span></div>
+    <div class="diary-rows" data-f="diary-rows">Checking diary…</div>
+    <footer class="small">nightly model jobs · sampled every 60s · Edmonton time</footer>
   </section>
 </main>
-<footer class="muted" id="build-version">Sample data · <a href="../old/">Previous demo</a></footer>
 </body>
 </html>

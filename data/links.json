@@ -1,0 +1,111 @@
+{
+  "available": true,
+  "generated_at": 1798711200,
+  "model": "studio-small",
+  "links": [
+    {
+      "label": "Field Notes",
+      "what": "Map wildflower sightings along the trail",
+      "date": "2026-12-20",
+      "theme": "ui-design",
+      "tags": [
+        "maps",
+        "design"
+      ],
+      "url": "/wiki/note-0",
+      "verdict": "adopt",
+      "needs_review": false
+    },
+    {
+      "label": "Tide Table",
+      "what": "Forecast the next low tide",
+      "date": "2026-12-21",
+      "theme": "hardware",
+      "tags": [
+        "audio",
+        "design"
+      ],
+      "url": "/wiki/note-1",
+      "verdict": "maybe",
+      "needs_review": false
+    },
+    {
+      "label": "Orbit Atlas",
+      "what": "Track the evening sky",
+      "date": "2026-12-22",
+      "theme": "local-models",
+      "tags": [
+        "print",
+        "design"
+      ],
+      "url": "/wiki/note-2",
+      "verdict": "reference",
+      "needs_review": false
+    },
+    {
+      "label": "Paper Trail",
+      "what": "Index scanned notebooks",
+      "date": "2026-12-23",
+      "theme": "ui-design",
+      "tags": [
+        "maps",
+        "design"
+      ],
+      "url": "/wiki/note-3",
+      "verdict": "skip",
+      "needs_review": false
+    },
+    {
+      "label": "Sound Garden",
+      "what": "Arrange ambient recordings",
+      "date": "2026-12-24",
+      "theme": "hardware",
+      "tags": [
+        "audio",
+        "design"
+      ],
+      "url": "/wiki/note-4",
+      "verdict": "adopt",
+      "needs_review": false
+    },
+    {
+      "label": "River Watch",
+      "what": "Chart seasonal water levels",
+      "date": "2026-12-25",
+      "theme": "local-models",
+      "tags": [
+        "print",
+        "design"
+      ],
+      "url": "/wiki/note-5",
+      "verdict": "maybe",
+      "needs_review": false
+    },
+    {
+      "label": "Ink Cabinet",
+      "what": "Catalogue pigment samples",
+      "date": "2026-12-26",
+      "theme": "ui-design",
+      "tags": [
+        "maps",
+        "design"
+      ],
+      "url": "/wiki/note-6",
+      "verdict": "reference",
+      "needs_review": false
+    },
+    {
+      "label": "Daybreak",
+      "what": "Schedule a sunrise walk",
+      "date": "2026-12-27",
+      "theme": "hardware",
+      "tags": [
+        "audio",
+        "design"
+      ],
+      "url": "/wiki/note-7",
+      "verdict": "skip",
+      "needs_review": false
+    }
+  ]
+}

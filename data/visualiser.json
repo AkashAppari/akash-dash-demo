@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "services": {
+    "collector": "active",
+    "viewer": "active",
+    "t3": "active"
+  }
+}
