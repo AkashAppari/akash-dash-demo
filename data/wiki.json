@@ -1,0 +1,94 @@
+{
+  "pages": [
+    {
+      "slug": "note-0",
+      "title": "Field Notes",
+      "type": "concept",
+      "tags": [],
+      "updated": "2026-12-31",
+      "summary": "Map wildflower sightings along the trail.",
+      "path": "note-0.md",
+      "words": 27,
+      "snippet": "Record observations in the field book. Review the latest entries at the weekly studio meeting."
+    },
+    {
+      "slug": "note-1",
+      "title": "Tide Table",
+      "type": "concept",
+      "tags": [],
+      "updated": "2026-12-31",
+      "summary": "Forecast the next low tide.",
+      "path": "note-1.md",
+      "words": 26,
+      "snippet": "Record observations in the field book. Review the latest entries at the weekly studio meeting."
+    },
+    {
+      "slug": "note-2",
+      "title": "Orbit Atlas",
+      "type": "concept",
+      "tags": [],
+      "updated": "2026-12-31",
+      "summary": "Track the evening sky.",
+      "path": "note-2.md",
+      "words": 25,
+      "snippet": "Record observations in the field book. Review the latest entries at the weekly studio meeting."
+    },
+    {
+      "slug": "note-3",
+      "title": "Paper Trail",
+      "type": "concept",
+      "tags": [],
+      "updated": "2026-12-31",
+      "summary": "Index scanned notebooks.",
+      "path": "note-3.md",
+      "words": 24,
+      "snippet": "Record observations in the field book. Review the latest entries at the weekly studio meeting."
+    },
+    {
+      "slug": "note-4",
+      "title": "Sound Garden",
+      "type": "concept",
+      "tags": [],
+      "updated": "2026-12-31",
+      "summary": "Arrange ambient recordings.",
+      "path": "note-4.md",
+      "words": 24,
+      "snippet": "Record observations in the field book. Review the latest entries at the weekly studio meeting."
+    },
+    {
+      "slug": "note-5",
+      "title": "River Watch",
+      "type": "concept",
+      "tags": [],
+      "updated": "2026-12-31",
+      "summary": "Chart seasonal water levels.",
+      "path": "note-5.md",
+      "words": 25,
+      "snippet": "Record observations in the field book. Review the latest entries at the weekly studio meeting."
+    },
+    {
+      "slug": "note-6",
+      "title": "Ink Cabinet",
+      "type": "concept",
+      "tags": [],
+      "updated": "2026-12-31",
+      "summary": "Catalogue pigment samples.",
+      "path": "note-6.md",
+      "words": 24,
+      "snippet": "Record observations in the field book. Review the latest entries at the weekly studio meeting."
+    },
+    {
+      "slug": "note-7",
+      "title": "Daybreak",
+      "type": "concept",
+      "tags": [],
+      "updated": "2026-12-31",
+      "summary": "Schedule a sunrise walk.",
+      "path": "note-7.md",
+      "words": 24,
+      "snippet": "Record observations in the field book. Review the latest entries at the weekly studio meeting."
+    }
+  ],
+  "generated_at": 1798711200,
+  "error": null
+}

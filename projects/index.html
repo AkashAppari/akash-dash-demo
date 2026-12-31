@@ -1,13 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
+<base href="../">
 <meta name="theme-color" content="#070c18">
+<link rel="apple-touch-icon" href="static/icon-192.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>akash-dash · Projects</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../app.css">
+<link rel="stylesheet" href="static/app.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'none'; form-action 'none'; base-uri 'self'">
+<script src="sample.js"></script>
+<script src="static/shared.js" defer></script>
+<script src="static/projects.js" defer></script>
 </head>
 <body>
   <div class="backdrop" aria-hidden="true">
@@ -113,78 +119,63 @@
   </div>
 
     <nav class="nav-rail" aria-label="Pages">
-    <a class="nav-btn" href="../" aria-label="Home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-7v-7h-4v7H3z"/></svg><span class="rail-label" aria-hidden="true">Home</span></a>
-    <a class="nav-btn active" href="../projects/" aria-current="page" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3z"/></svg><span class="rail-label" aria-hidden="true">Projects</span></a>
-    <a class="nav-btn" href="../threads/" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><span class="rail-label" aria-hidden="true">Threads</span></a>
-    <a class="nav-btn" href="../wiki/" aria-label="Wiki" title="Wiki"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg><span class="rail-label" aria-hidden="true">Wiki</span></a>
-    <a class="nav-btn" href="../server/" aria-label="Server" title="Server"><svg viewBox="0 0 24 24"><path d="M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1"/></svg><span class="rail-label" aria-hidden="true">Server</span></a>
-    <a class="nav-btn" href="../lights/" aria-label="Lights" title="Lights"><svg viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg><span class="rail-label" aria-hidden="true">Lights</span></a>
-    <a class="nav-btn" href="../links/" aria-label="Links" title="Links"><svg viewBox="0 0 24 24"><path d="M10 14l4-4M8 10l-4 4a4 4 0 0 0 6 6l4-4M16 14l4-4a4 4 0 0 0-6-6l-4 4"/></svg><span class="rail-label" aria-hidden="true">Links</span></a>
-    <a class="nav-btn" href="../terminal/" aria-label="Terminal" title="Terminal"><svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M13 18h7"/></svg><span class="rail-label" aria-hidden="true">Terminal</span></a>
+    <a class="nav-btn" href="./">Home</a>
+    <a class="nav-btn" href="projects/" aria-current="page">Projects</a>
+    <a class="nav-btn" href="threads/">Threads</a>
+    <a class="nav-btn" href="wiki/">Wiki</a>
+    <a class="nav-btn" href="server/">Server</a>
+    <a class="nav-btn" href="lights/">Lights</a>
+    <a class="nav-btn" href="links/">Links</a>
+    <a class="nav-btn" href="terminal/">Terminal</a>
     </nav>
 
 <header class="tabbar">
-  <a class="brand" href="../">akash-dash</a>
-  <span id="sys" class="sys" role="status"><span class="dot6 ok"></span><span>Sample data</span></span>
+  <a class="brand" href="./">akash-dash</a>
+  <span id="sample" class="caps" style="align-self:center" title="Sample data only. Changes are disabled.">SAMPLE DATA</span><span id="sys" class="sys" role="status" title="from /api/status"><span class="dot6"></span><span>checking</span></span>
 </header>
 
-<main class="srv ">
-  <h1>Projects</h1>
-  <div class="searchbar">
-    <div class="search"><input type="search" aria-label="Search projects" placeholder="Search projects…" disabled></div>
-    <div class="tags"><span class="chip chosen">All 8</span><span class="chip">Maps 3</span><span class="chip">Tools 3</span><span class="chip">Writing 2</span></div>
-  </div>
-  <section aria-label="Project catalog">
-    <article class="card">
-      <span class="dot up" role="img" aria-label="Live"></span>
-      <div class="card-main"><h2 class="card-name">Tide Atlas</h2><p class="one-line">Compare tide windows along a coastal route.</p></div>
-      <span class="wdate">Touched 12m ago</span>
-      <div class="card-sub tags"><span class="chip">Maps</span><span class="chip">Python</span><span class="chip">web</span></div>
-    </article>
-    <article class="card">
-      <span class="dot up" role="img" aria-label="Live"></span>
-      <div class="card-main"><h2 class="card-name">Birch Notes</h2><p class="one-line">Search handwritten field notes by place.</p></div>
-      <span class="wdate">Touched 38m ago</span>
-      <div class="card-sub tags"><span class="chip">Writing</span><span class="chip">Swift</span><span class="chip">mobile</span></div>
-    </article>
-    <article class="card">
-      <span class="dot up" role="img" aria-label="Live"></span>
-      <div class="card-main"><h2 class="card-name">Parcel Loom</h2><p class="one-line">Group outgoing parcels into packing lists.</p></div>
-      <span class="wdate">Touched 2h ago</span>
-      <div class="card-sub tags"><span class="chip">Tools</span><span class="chip">Go</span><span class="chip">cli</span></div>
-    </article>
-    <article class="card">
-      <span class="dot up" role="img" aria-label="Live"></span>
-      <div class="card-main"><h2 class="card-name">Orchard Maps</h2><p class="one-line">Track harvest dates by row and variety.</p></div>
-      <span class="wdate">Touched 5h ago</span>
-      <div class="card-sub tags"><span class="chip">Maps</span><span class="chip">SQLite</span><span class="chip">data</span></div>
-    </article>
-    <article class="card">
-      <span class="dot up" role="img" aria-label="Live"></span>
-      <div class="card-main"><h2 class="card-name">Copper Queue</h2><p class="one-line">Schedule print jobs for the workshop.</p></div>
-      <span class="wdate">Touched 1d ago</span>
-      <div class="card-sub tags"><span class="chip">Tools</span><span class="chip">Rust</span><span class="chip">web</span></div>
-    </article>
-    <article class="card">
-      <span class="dot" role="img" aria-label="Offline"></span>
-      <div class="card-main"><h2 class="card-name">Paper Ferry</h2><p class="one-line">Turn a reading list into a pocket booklet.</p></div>
-      <span class="wdate">Touched 3d ago</span>
-      <div class="card-sub tags"><span class="chip">Writing</span><span class="chip">Python</span><span class="chip">mobile</span></div>
-    </article>
-    <article class="card">
-      <span class="dot" role="img" aria-label="Offline"></span>
-      <div class="card-main"><h2 class="card-name">Lichen Log</h2><p class="one-line">Record changes along a forest transect.</p></div>
-      <span class="wdate">Touched 6d ago</span>
-      <div class="card-sub tags"><span class="chip">Maps</span><span class="chip">Swift</span><span class="chip">cli</span></div>
-    </article>
-    <article class="card">
-      <span class="dot" role="img" aria-label="Offline"></span>
-      <div class="card-main"><h2 class="card-name">Prism Drawer</h2><p class="one-line">Extract a palette from a contact sheet.</p></div>
-      <span class="wdate">Touched 8d ago</span>
-      <div class="card-sub tags"><span class="chip">Tools</span><span class="chip">Rust</span><span class="chip">data</span></div>
-    </article>
-  </section>
-</main>
-<footer class="muted" id="build-version">Sample data · <a href="../old/">Previous demo</a></footer>
+<div class="searchbar">
+  <label class="search">
+    <span class="sr-only">Search projects</span>
+    <input id="q" type="search" placeholder="Search projects…" autocomplete="off" spellcheck="false">
+    <kbd aria-hidden="true">/</kbd>
+  </label>
+  <span id="count" class="count" aria-live="polite">loading…</span>
+</div>
+
+<div class="layout">
+  <nav class="rail" aria-label="Groups and tags">
+    <ul id="groups" class="groups"></ul>
+    <details class="tagbox">
+      <summary id="tags-label">Tags</summary>
+      <div id="tags" class="tags" aria-label="Filter by tag"></div>
+    </details>
+  </nav>
+  <main id="main" class="main">
+    <p id="empty" class="empty" hidden></p>
+    <div id="sections"></div>
+  </main>
+</div>
+
+<footer class="foot">
+  <span id="f-indexed">– indexed</span>
+  <span class="sep" aria-hidden="true">·</span>
+  <span id="f-missing" title="python3 tools/scan_missing.py">checking ~/projects…</span>
+  <span class="sep" aria-hidden="true">·</span>
+  <span id="f-probed">not probed yet</span>
+  <span class="sep" aria-hidden="true">·</span>
+  <button id="f-links" class="foot-btn" type="button" aria-pressed="false"><span class="dot6"></span><span>checking links…</span></button>
+  <span class="sep" aria-hidden="true">·</span>
+  <a href="./">Home</a>
+  <span class="sep" aria-hidden="true">·</span>
+  <a href="old/">Old demo</a>
+</footer>
+
+<template id="icon-discord">
+  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor">
+    <path fill-rule="evenodd" d="M3 3.5Q4.5 2.7 6 2.5L6.5 3.5Q8 3.3 9.5 3.5L10 2.5Q11.5 2.7 13 3.5Q15.3 7 15 11.5Q13.5 12.8 11 13.5L10.2 12.1L11.7 11.3L11.4 11Q8 12.6 4.6 11L4.3 11.3L5.8 12.1L5 13.5Q2.5 12.8 1 11.5Q.7 7 3 3.5M4.5 8.4a1.25 1.5 0 1 0 2.5 0a1.25 1.5 0 1 0-2.5 0M9 8.4a1.25 1.5 0 1 0 2.5 0a1.25 1.5 0 1 0-2.5 0"/>
+  </svg>
+</template>
+<template id="icon-repo"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="4.5" cy="3.5" r="1.6"/><circle cx="4.5" cy="12.5" r="1.6"/><circle cx="11.5" cy="5.5" r="1.6"/><path d="M4.5 5.1v5.8M11.5 7.1c0 2.6-7 1.9-7 3.8"/></svg></template>
 </body>
 </html>

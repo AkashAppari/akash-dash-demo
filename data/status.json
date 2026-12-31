@@ -1,0 +1,45 @@
+{
+  "results": {
+    "field-notes": {
+      "state": "up",
+      "ms": 12,
+      "reason": "OK"
+    },
+    "tide-table": {
+      "state": "up",
+      "ms": 12,
+      "reason": "OK"
+    },
+    "orbit-atlas": {
+      "state": "up",
+      "ms": 12,
+      "reason": "OK"
+    },
+    "paper-trail": {
+      "state": "up",
+      "ms": 12,
+      "reason": "OK"
+    },
+    "sound-garden": {
+      "state": "up",
+      "ms": 12,
+      "reason": "OK"
+    },
+    "river-watch": {
+      "state": "up",
+      "ms": 12,
+      "reason": "OK"
+    },
+    "ink-cabinet": {
+      "state": "up",
+      "ms": 12,
+      "reason": "OK"
+    },
+    "daybreak": {
+      "state": "up",
+      "ms": 12,
+      "reason": "OK"
+    }
+  },
+  "probed_at": 1798711200
+}

@@ -1,0 +1,15 @@
+{
+  "generated_at": 1798711200,
+  "whisper": {
+    "up": true,
+    "model": "small",
+    "cpu_threads": 4
+  },
+  "lmstudio": {
+    "up": true,
+    "loaded": [
+      "studio-small"
+    ],
+    "downloaded": 4
+  }
+}

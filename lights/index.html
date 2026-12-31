@@ -1,13 +1,20 @@
 <!doctype html>
 <html lang="en">
 <head>
+<base href="../">
 <meta name="theme-color" content="#070c18">
+<link rel="apple-touch-icon" href="static/icon-192.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>akash-dash · Lights</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="../app.css">
+<link rel="stylesheet" href="static/app.css">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'none'; form-action 'none'; base-uri 'self'">
+<script src="sample.js"></script>
+<script src="static/shared.js" defer></script>
+<script src="static/lights-core.js" defer></script>
+<script src="static/lights.js" defer></script>
 </head>
 <body>
   <div class="backdrop" aria-hidden="true">
@@ -113,48 +120,68 @@
   </div>
 
     <nav class="nav-rail" aria-label="Pages">
-    <a class="nav-btn" href="../" aria-label="Home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-7v-7h-4v7H3z"/></svg><span class="rail-label" aria-hidden="true">Home</span></a>
-    <a class="nav-btn" href="../projects/" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3z"/></svg><span class="rail-label" aria-hidden="true">Projects</span></a>
-    <a class="nav-btn" href="../threads/" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><span class="rail-label" aria-hidden="true">Threads</span></a>
-    <a class="nav-btn" href="../wiki/" aria-label="Wiki" title="Wiki"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg><span class="rail-label" aria-hidden="true">Wiki</span></a>
-    <a class="nav-btn" href="../server/" aria-label="Server" title="Server"><svg viewBox="0 0 24 24"><path d="M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1"/></svg><span class="rail-label" aria-hidden="true">Server</span></a>
-    <a class="nav-btn active" href="../lights/" aria-current="page" aria-label="Lights" title="Lights"><svg viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg><span class="rail-label" aria-hidden="true">Lights</span></a>
-    <a class="nav-btn" href="../links/" aria-label="Links" title="Links"><svg viewBox="0 0 24 24"><path d="M10 14l4-4M8 10l-4 4a4 4 0 0 0 6 6l4-4M16 14l4-4a4 4 0 0 0-6-6l-4 4"/></svg><span class="rail-label" aria-hidden="true">Links</span></a>
-    <a class="nav-btn" href="../terminal/" aria-label="Terminal" title="Terminal"><svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M13 18h7"/></svg><span class="rail-label" aria-hidden="true">Terminal</span></a>
+    <a class="nav-btn" href="./">Home</a>
+    <a class="nav-btn" href="projects/">Projects</a>
+    <a class="nav-btn" href="threads/">Threads</a>
+    <a class="nav-btn" href="wiki/">Wiki</a>
+    <a class="nav-btn" href="server/">Server</a>
+    <a class="nav-btn" href="lights/" aria-current="page">Lights</a>
+    <a class="nav-btn" href="links/">Links</a>
+    <a class="nav-btn" href="terminal/">Terminal</a>
     </nav>
 
 <header class="tabbar">
-  <a class="brand" href="../">akash-dash</a>
-  <span id="sys" class="sys" role="status"><span class="dot6 ok"></span><span>Sample data</span></span>
+  <a class="brand" href="./">akash-dash</a>
+  <span id="sample" class="caps" style="align-self:center" title="Sample data only. Changes are disabled.">SAMPLE DATA</span><span id="sys" class="sys" role="status" title="from /api/status"><span class="dot6"></span><span>checking</span></span>
 </header>
 
-<main class="lights">
-  <h1>Lights</h1>
-  <fieldset>
-    <div class="light-line"><h2>Studio</h2><span class="muted">3 of 4 on</span></div>
-    <div class="bulb muted"><span>Bulb</span><span>Power</span><span>Brightness</span><span>Colour</span></div>
-    <div class="bulb" style="--light: #ffd193">
-      <strong>Desk</strong><span>On</span>
-      <div>85%<div class="bar"><span class="bar-fill" style="width: 85%"></span></div></div>
-      <span class="swatch" role="img" aria-label="Amber"></span>
+<main class="lights" aria-label="Lights">
+  <fieldset id="controls">
+    <div class="light-line">
+      <div role="group" aria-label="Room">
+        <button data-room="living" aria-pressed="true">Living</button>
+        <button data-room="bedroom" aria-pressed="false">Bedroom</button>
+      </div>
+      <button id="power" disabled>Lights —</button>
     </div>
-    <div class="bulb" style="--light: #a59aff">
-      <strong>Shelf</strong><span>On</span>
-      <div>45%<div class="bar"><span class="bar-fill" style="width: 45%"></span></div></div>
-      <span class="swatch" role="img" aria-label="Lavender"></span>
+    <p id="plug" hidden>When the Wemo plug is off in Apple Home, the bedroom bulbs are unreachable.</p>
+    <div role="status">
+      <span class="caps" id="reading">Loading</span>
+      <span id="progress"></span>
+      <div id="failure" class="err"></div>
     </div>
-    <div class="bulb" style="--light: #96cbff">
-      <strong>Window</strong><span>Off</span>
-      <div>0%<div class="bar"><span class="bar-fill" style="width: 0%"></span></div></div>
-      <span class="swatch" role="img" aria-label="Sky blue"></span>
-    </div>
-    <div class="bulb" style="--light: #ff936d">
-      <strong>Reading</strong><span>On</span>
-      <div>65%<div class="bar"><span class="bar-fill" style="width: 65%"></span></div></div>
-      <span class="swatch" role="img" aria-label="Coral"></span>
-    </div>
+    <section>
+      <h2 class="caps">Scenes</h2>
+      <div class="light-group">
+        <button data-preset="warm">Default</button>
+        <button data-preset="nap">Nap</button>
+        <button data-preset="midnight">Midnight</button>
+      </div>
+    </section>
+    <section>
+      <div class="light-line">
+        <h2 class="caps">Adjust</h2>
+        <div role="group" aria-label="Adjust bulbs">
+          <button data-aim="0">Both</button>
+          <button data-aim="1">Left</button>
+          <button data-aim="2">Right</button>
+        </div>
+      </div>
+      <label class="light-line" id="brightness-label" for="brightness">Brightness <output id="level">—</output></label>
+      <input id="brightness" type="range" aria-labelledby="brightness-label" min="1" max="100">
+      <label class="light-line" id="kelvin-label" for="kelvin">Temperature <output id="temp">—</output></label>
+      <input id="kelvin" type="range" aria-labelledby="kelvin-label" aria-describedby="kelvin-scale" min="2700" max="6500" step="100">
+      <div id="kelvin-scale" class="light-line scale"><span>2700K warm</span><span>4600K mid</span><span>6500K cool</span></div>
+      <h2 class="caps">Colour</h2>
+      <div id="colours" class="light-line"></div>
+      <p class="muted">Changing a setting turns the selected bulbs on.</p>
+    </section>
+    <section>
+      <div class="light-line"><h2 class="caps">Bulbs</h2><button data-preset="off">All Off</button></div>
+      <div class="bulb muted bulb-head"><span>Bulb</span><span>State</span><span>Brightness</span><span>Temperature</span></div>
+      <div id="bulbs"></div>
+    </section>
   </fieldset>
 </main>
-<footer class="muted" id="build-version">Sample data · <a href="../old/">Previous demo</a></footer>
 </body>
 </html>

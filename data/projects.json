@@ -1,0 +1,166 @@
+{
+  "groups": [
+    {
+      "id": "studio",
+      "label": "Studio"
+    },
+    {
+      "id": "lab",
+      "label": "Workshop"
+    }
+  ],
+  "projects": [
+    {
+      "id": "field-notes",
+      "name": "Field Notes",
+      "group": "studio",
+      "tags": [
+        "maps",
+        "design"
+      ],
+      "one_line": "Map wildflower sightings along the trail",
+      "last": "2026-12-20",
+      "links": [
+        {
+          "label": "Notes",
+          "url": "wiki/note-0"
+        }
+      ],
+      "quick": true,
+      "probe": "wiki/note-0"
+    },
+    {
+      "id": "tide-table",
+      "name": "Tide Table",
+      "group": "studio",
+      "tags": [
+        "audio",
+        "design"
+      ],
+      "one_line": "Forecast the next low tide",
+      "last": "2026-12-21",
+      "links": [
+        {
+          "label": "Notes",
+          "url": "wiki/note-1"
+        }
+      ],
+      "quick": true,
+      "probe": "wiki/note-1"
+    },
+    {
+      "id": "orbit-atlas",
+      "name": "Orbit Atlas",
+      "group": "studio",
+      "tags": [
+        "print",
+        "design"
+      ],
+      "one_line": "Track the evening sky",
+      "last": "2026-12-22",
+      "links": [
+        {
+          "label": "Notes",
+          "url": "wiki/note-2"
+        }
+      ],
+      "quick": true,
+      "probe": "wiki/note-2"
+    },
+    {
+      "id": "paper-trail",
+      "name": "Paper Trail",
+      "group": "studio",
+      "tags": [
+        "maps",
+        "design"
+      ],
+      "one_line": "Index scanned notebooks",
+      "last": "2026-12-23",
+      "links": [
+        {
+          "label": "Notes",
+          "url": "wiki/note-3"
+        }
+      ],
+      "quick": true,
+      "probe": "wiki/note-3"
+    },
+    {
+      "id": "sound-garden",
+      "name": "Sound Garden",
+      "group": "lab",
+      "tags": [
+        "audio",
+        "design"
+      ],
+      "one_line": "Arrange ambient recordings",
+      "last": "2026-12-24",
+      "links": [
+        {
+          "label": "Notes",
+          "url": "wiki/note-4"
+        }
+      ],
+      "quick": false,
+      "probe": "wiki/note-4"
+    },
+    {
+      "id": "river-watch",
+      "name": "River Watch",
+      "group": "lab",
+      "tags": [
+        "print",
+        "design"
+      ],
+      "one_line": "Chart seasonal water levels",
+      "last": "2026-12-25",
+      "links": [
+        {
+          "label": "Notes",
+          "url": "wiki/note-5"
+        }
+      ],
+      "quick": false,
+      "probe": "wiki/note-5"
+    },
+    {
+      "id": "ink-cabinet",
+      "name": "Ink Cabinet",
+      "group": "lab",
+      "tags": [
+        "maps",
+        "design"
+      ],
+      "one_line": "Catalogue pigment samples",
+      "last": "2026-12-26",
+      "links": [
+        {
+          "label": "Notes",
+          "url": "wiki/note-6"
+        }
+      ],
+      "quick": false,
+      "probe": "wiki/note-6"
+    },
+    {
+      "id": "daybreak",
+      "name": "Daybreak",
+      "group": "lab",
+      "tags": [
+        "audio",
+        "design"
+      ],
+      "one_line": "Schedule a sunrise walk",
+      "last": "2026-12-27",
+      "links": [
+        {
+          "label": "Notes",
+          "url": "wiki/note-7"
+        }
+      ],
+      "quick": false,
+      "probe": "wiki/note-7"
+    }
+  ]
+}

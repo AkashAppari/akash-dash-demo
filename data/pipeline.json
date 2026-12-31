@@ -1,0 +1,42 @@
+{
+  "generated_at": 1798711200,
+  "age_s": 20,
+  "jobs": {
+    "morning": {
+      "at": 1798710780,
+      "done": 6,
+      "due": 2,
+      "unjudged": 3
+    },
+    "titles": {
+      "at": 1798710780,
+      "done": 6,
+      "due": 2,
+      "unjudged": 3
+    },
+    "captions": {
+      "at": 1798710780,
+      "done": 6,
+      "due": 2,
+      "unjudged": 3
+    },
+    "reminders": {
+      "at": 1798710780,
+      "done": 6,
+      "due": 2,
+      "unjudged": 3
+    },
+    "reflect": {
+      "at": 1798710780,
+      "done": 6,
+      "due": 2,
+      "unjudged": 3
+    },
+    "digest": {
+      "at": 1798710780,
+      "done": 6,
+      "due": 2,
+      "unjudged": 3
+    }
+  }
+}
