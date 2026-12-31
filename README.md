@@ -1,7 +1,11 @@
 # akash-dash — demo
 
-Sample homepage of a personal project dashboard: two clocks, quota/credit meters, agent status, news lanes and recent work.
+Sample homepage of a personal dashboard: icon rail, two clocks with weather, quota/credit meters, agent and
+service rows, a jump row, news lanes and recent work.
 
 **Live page:** https://akashappari.github.io/akash-dash-demo/
 
-Output-only demo — placeholder data, tabs are inert, the real dashboard is private.
+The previous demo (tab-bar design) is kept at https://akashappari.github.io/akash-dash-demo/old/
+
+Output-only demo — placeholder data, tabs are inert, no scripts and no network calls. The real dashboard is
+private.

@@ -1,153 +1,256 @@
 <!doctype html>
 <html lang="en">
 <head>
+<meta name="theme-color" content="#070c18">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>akash-dash · sample home</title>
+<title>akash-dash · Home</title>
 <link rel="icon" href="data:,">
-<meta name="description" content="akash-dash — a personal project dashboard. Sample homepage demo; all figures are sample data.">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
+  <div class="backdrop" aria-hidden="true">
+    <div class="backdrop-glow"></div>
+    <svg viewBox="0 0 1440 640" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="mist-1" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#759ade" stop-opacity="0.09"/>
+          <stop offset="100%" stop-color="#759ade" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="mist-2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#759ade" stop-opacity="0.14"/>
+          <stop offset="100%" stop-color="#192743" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <!-- Back ridge #1 -->
+      <path d="M0,255 C170,185 330,170 520,235 C710,300 880,150 1110,195 C1270,226 1365,190 1440,175 L1440,640 L0,640 Z" fill="#16203a"/>
+    </svg>
+    <svg viewBox="0 0 1440 640" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Ridge #2 -->
+      <path d="M0,315 C200,250 390,275 590,320 C790,365 980,220 1210,270 C1330,296 1400,285 1440,275 L1440,640 L0,640 Z" fill="#121c33"/>
+    </svg>
+    <svg viewBox="0 0 1440 640" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Soft mist veil -->
+      <path d="M0,350 C260,305 520,370 820,325 C1060,290 1260,340 1440,315 L1440,460 L0,460 Z" fill="url(#mist-1)"/>
+    </svg>
+    <svg viewBox="0 0 1440 640" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Ridge #3 -->
+      <path d="M0,385 C190,335 420,375 660,355 C900,335 1100,295 1310,355 C1375,374 1415,380 1440,375 L1440,640 L0,640 Z" fill="#10182c"/>
+    </svg>
+    <div class="ridge">
+      <svg viewBox="0 0 2880 640" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Ridge #4 -->
+        <path d="M0,445
+          c10,-2 58,-12 68,-10 16,-3 58,-8 68,-5 17,0 31,-8 41,-12 10,-1 70,8 80,6
+          c17,1 71,-3 81,-2 22,0 55,17 65,13 15,-3 49,8 59,4 7,-3 50,-7 60,-9
+          c7,1 66,7 76,4 17,-2 48,-7 58,-8 9,-2 70,-16 80,-15 14,3 31,2 41,4
+          c21,-3 75,-21 85,-18 17,1 31,11 41,8 10,-1 66,1 76,-3 16,2 45,12 55,15
+          c17,3 54,6 64,2 13,3 88,16 98,12 16,0 33,-7 43,-4 19,-1 73,14 83,15
+          c16,-2 60,7 70,8 12,-3 38,-3 48,-5
+          c10,-2 58,-12 68,-10 16,-3 58,-8 68,-5 17,0 31,-8 41,-12 10,-1 70,8 80,6
+          c17,1 71,-3 81,-2 22,0 55,17 65,13 15,-3 49,8 59,4 7,-3 50,-7 60,-9
+          c7,1 66,7 76,4 17,-2 48,-7 58,-8 9,-2 70,-16 80,-15 14,3 31,2 41,4
+          c21,-3 75,-21 85,-18 17,1 31,11 41,8 10,-1 66,1 76,-3 16,2 45,12 55,15
+          c17,3 54,6 64,2 13,3 88,16 98,12 16,0 33,-7 43,-4 19,-1 73,14 83,15
+          c16,-2 60,7 70,8 12,-3 38,-3 48,-5 L2880,640 L0,640 Z" fill="#1b2945"/>
+      </svg>
+    </div>
+    <div class="ridge reverse">
+      <svg viewBox="0 0 2880 640" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Ridge #5 -->
+        <path d="M0,505
+          c10,-2 42,-10 52,-7 17,-3 84,-17 94,-13 7,2 23,9 33,5 7,0 68,-8 78,-7
+          c20,2 46,8 56,12 14,3 80,-1 90,-4 22,1 52,11 62,12 18,-2 58,-8 68,-7
+          c21,-1 66,-16 76,-12 20,3 39,8 49,4 10,-2 44,-10 54,-10 10,2 48,4 58,3
+          c20,1 81,-18 91,-17 16,-1 25,10 35,7 19,1 79,-15 89,-11 22,-2 58,16 68,14
+          c20,2 67,4 77,6 18,1 17,-3 27,-4 9,0 84,22 94,18 10,3 44,2 54,4
+          c19,-1 53,15 63,12 7,0 62,-3 72,-5
+          c10,-2 42,-10 52,-7 17,-3 84,-17 94,-13 7,2 23,9 33,5 7,0 68,-8 78,-7
+          c20,2 46,8 56,12 14,3 80,-1 90,-4 22,1 52,11 62,12 18,-2 58,-8 68,-7
+          c21,-1 66,-16 76,-12 20,3 39,8 49,4 10,-2 44,-10 54,-10 10,2 48,4 58,3
+          c20,1 81,-18 91,-17 16,-1 25,10 35,7 19,1 79,-15 89,-11 22,-2 58,16 68,14
+          c20,2 67,4 77,6 18,1 17,-3 27,-4 9,0 84,22 94,18 10,3 44,2 54,4
+          c19,-1 53,15 63,12 7,0 62,-3 72,-5 L2880,640 L0,640 Z" fill="#10192e"/>
+      </svg>
+    </div>
+    <div class="ridge">
+      <svg viewBox="0 0 2880 640" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Soft white misty ridge near bottom -->
+        <path d="M0,535
+          c10,-2 37,-4 47,-8 15,-3 58,0 68,4 18,0 55,-15 65,-16 19,0 74,14 84,10
+          c12,1 42,-5 52,-3 14,-2 88,7 98,11 12,-1 32,-6 42,-4 11,1 53,16 63,12
+          c18,1 77,-2 87,-6 12,0 31,-12 41,-14 18,3 80,5 90,4 18,3 19,-5 29,-8
+          c12,3 91,5 101,3 21,2 28,-5 38,-9 14,0 73,-12 83,-12 22,1 68,12 78,8
+          c18,2 41,-9 51,-12 21,-1 62,21 72,17 21,0 47,4 57,5 17,3 66,15 76,17
+          c15,3 50,9 60,6 16,-1 48,-3 58,-5
+          c10,-2 37,-4 47,-8 15,-3 58,0 68,4 18,0 55,-15 65,-16 19,0 74,14 84,10
+          c12,1 42,-5 52,-3 14,-2 88,7 98,11 12,-1 32,-6 42,-4 11,1 53,16 63,12
+          c18,1 77,-2 87,-6 12,0 31,-12 41,-14 18,3 80,5 90,4 18,3 19,-5 29,-8
+          c12,3 91,5 101,3 21,2 28,-5 38,-9 14,0 73,-12 83,-12 22,1 68,12 78,8
+          c18,2 41,-9 51,-12 21,-1 62,21 72,17 21,0 47,4 57,5 17,3 66,15 76,17
+          c15,3 50,9 60,6 16,-1 48,-3 58,-5 L2880,640 L0,640 Z" fill="url(#mist-2)"/>
+      </svg>
+    </div>
+    <div class="ridge reverse">
+      <svg viewBox="0 0 2880 640" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Front darkest ridge #6 -->
+        <path d="M0,580
+          c10,-2 49,-7 59,-9 11,-2 78,3 88,5 19,2 52,-14 62,-10 9,-2 30,0 40,4
+          c16,3 70,-17 80,-13 15,0 71,15 81,13 20,0 47,7 57,4 11,-1 66,-13 76,-10
+          c8,-2 52,14 62,11 13,-1 23,-7 33,-9 16,0 89,-1 99,-5 19,1 17,4 27,3
+          c20,1 86,-19 96,-18 17,2 41,2 51,6 15,1 75,-13 85,-11 17,1 34,14 44,17
+          c13,2 54,-7 64,-7 16,-3 73,13 83,16 22,3 60,10 70,7 9,-1 56,-7 66,-4
+          c20,-2 51,11 61,15 16,0 46,-3 56,-5
+          c10,-2 49,-7 59,-9 11,-2 78,3 88,5 19,2 52,-14 62,-10 9,-2 30,0 40,4
+          c16,3 70,-17 80,-13 15,0 71,15 81,13 20,0 47,7 57,4 11,-1 66,-13 76,-10
+          c8,-2 52,14 62,11 13,-1 23,-7 33,-9 16,0 89,-1 99,-5 19,1 17,4 27,3
+          c20,1 86,-19 96,-18 17,2 41,2 51,6 15,1 75,-13 85,-11 17,1 34,14 44,17
+          c13,2 54,-7 64,-7 16,-3 73,13 83,16 22,3 60,10 70,7 9,-1 56,-7 66,-4
+          c20,-2 51,11 61,15 16,0 46,-3 56,-5 L2880,640 L0,640 Z" fill="#0a1121" opacity="0.88"/>
+      </svg>
+    </div>
+  </div>
+
+    <nav class="nav-rail" aria-label="Pages">
+    <span class="rail-marker"></span>
+    <a class="nav-btn active" href="./" aria-current="page" aria-label="Home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-7v-7h-4v7H3z"/></svg><span class="rail-label" aria-hidden="true">Home</span></a>
+    <a class="nav-btn" role="link" aria-disabled="true" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3z"/></svg><span class="rail-label" aria-hidden="true">Projects</span></a>
+    <a class="nav-btn" role="link" aria-disabled="true" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><span class="rail-label" aria-hidden="true">Threads</span></a>
+    <a class="nav-btn" role="link" aria-disabled="true" aria-label="Wiki" title="Wiki"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg><span class="rail-label" aria-hidden="true">Wiki</span></a>
+    <a class="nav-btn" role="link" aria-disabled="true" aria-label="Server" title="Server"><svg viewBox="0 0 24 24"><path d="M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1"/></svg><span class="rail-label" aria-hidden="true">Server</span></a>
+    <a class="nav-btn" role="link" aria-disabled="true" aria-label="Lights" title="Lights"><svg viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg><span class="rail-label" aria-hidden="true">Lights</span></a>
+    <a class="nav-btn" role="link" aria-disabled="true" aria-label="Links" title="Links"><svg viewBox="0 0 24 24"><path d="M10 14l4-4M8 10l-4 4a4 4 0 0 0 6 6l4-4M16 14l4-4a4 4 0 0 0-6-6l-4 4"/></svg><span class="rail-label" aria-hidden="true">Links</span></a>
+    <a class="nav-btn" role="link" aria-disabled="true" aria-label="Terminal" title="Terminal"><svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M13 18h7"/></svg><span class="rail-label" aria-hidden="true">Terminal</span></a>
+    </nav>
+
 <header class="tabbar">
-  <span class="brand" aria-label="akash-dash">akash-dash</span>
-  <nav class="tabs" aria-label="Pages">
-    <span class="tab" aria-current="page">Home</span>
-    <span class="tab" aria-disabled="true">Projects</span>
-    <span class="tab" aria-disabled="true">Wiki</span>
-    <span class="tab" aria-disabled="true">Server</span>
-    <span class="tab" aria-disabled="true">Lights</span>
-    <span class="tab" aria-disabled="true">Links</span>
-  </nav>
-  <span id="sys" class="sys" role="status" title="sample data"><span class="dot6 ok"></span><span>nominal</span></span>
+  <a class="brand" href="./">akash-dash</a>
+  <span id="sys" class="sys" role="status"><span class="dot6 ok"></span><span>Sample data</span></span>
 </header>
 
-<section class="home" aria-label="Today">
+<main class="home" aria-label="Today">
   <div class="clocks">
-    <article class="clock" data-zone="America/Edmonton" data-label="Calgary">
+    <article class="clock" id="clock-0" data-zone="America/Edmonton">
       <div class="clock-top">
         <div>
           <h2 class="clock-label">Calgary <span class="caps clock-zone">· UTC−6</span></h2>
-          <div class="clock-date"></div>
+          <div class="clock-date">Thu, Jun 18, 2026</div>
         </div>
-        <div class="clock-time"><span class="clock-hm">--:--</span><span class="clock-s">:--</span></div>
+        <div class="clock-time"><span class="clock-hm">08:42</span><span class="clock-s">:16</span></div>
       </div>
-      <div class="clock-wx"><span class="wx-temp">-3°</span><span class="wx-hl">H 5° · L -4°</span><span class="wx-cond">Partly cloudy</span></div>
+      <div class="clock-wx"><span class="wx-temp">14°</span><span class="wx-hl">H 22° · L 9°</span><span class="wx-cond">Mostly sunny</span></div>
       <div class="sun">
-        <div class="sunbar" role="img" aria-label="63% daylight"><span class="sunbar-fill" style="width: 63.3%;"></span><span class="sunbar-now" style="left: 63.3%;"></span></div>
-        <div class="sun-ends caps"><span class="sun-rise">sunrise 9:34 am</span><span class="sun-pct">63% daylight</span><span class="sun-set">sunset 5:30 pm</span></div>
+        <div class="sunbar" role="img" aria-label="20% daylight"><span class="sunbar-fill" style="width:20%"></span><span class="sunbar-now" style="left:20%"></span></div>
+        <div class="sun-ends caps"><span class="sun-rise">sunrise 05:22</span><span class="sun-pct">20% daylight</span><span class="sun-set">sunset 21:51</span></div>
       </div>
     </article>
-    <article class="clock" data-zone="Asia/Kolkata" data-label="Bangalore" data-ahead=" · 11h 30m ahead">
+    <article class="clock" id="clock-1" data-zone="Asia/Kolkata">
       <div class="clock-top">
         <div>
           <h2 class="clock-label">Bangalore <span class="caps clock-zone">· UTC+5:30</span></h2>
-          <div class="clock-date"></div>
+          <div class="clock-date">Thu, Jun 18, 2026 · +11h 30m</div>
         </div>
-        <div class="clock-time"><span class="clock-hm">--:--</span><span class="clock-s">:--</span></div>
+        <div class="clock-time"><span class="clock-hm">20:12</span><span class="clock-s">:16</span></div>
       </div>
-      <div class="clock-wx"><span class="wx-temp">29°</span><span class="wx-hl">H 29° · L 17°</span><span class="wx-cond">Mostly clear</span></div>
+      <div class="clock-wx"><span class="wx-temp">23°</span><span class="wx-hl">H 28° · L 20°</span><span class="wx-cond">Light rain</span></div>
       <div class="sun">
-        <div class="sunbar" role="img" aria-label="63% daylight"><span class="sunbar-fill" style="width: 63.3%;"></span><span class="sunbar-now" style="left: 63.3%;"></span></div>
-        <div class="sun-ends caps"><span class="sun-rise">sunrise 6:34 am</span><span class="sun-pct">63% daylight</span><span class="sun-set">sunset 5:56 pm</span></div>
+        <div class="sunbar night" role="img" aria-label="after sunset"><span class="sunbar-fill" style="width:100%"></span><span class="sunbar-now" style="left:100%"></span></div>
+        <div class="sun-ends caps"><span class="sun-rise">sunrise 05:56</span><span class="sun-pct">after sunset</span><span class="sun-set">sunset 18:49</span></div>
       </div>
     </article>
   </div>
-
   <div id="quota" class="quota">
     <section class="qpanel live">
       <div class="qhead"><h2 class="caps">Claude</h2><span class="qvalue">72% left</span></div>
-      <div class="meter"><span class="meter-fill" style="width: 72%;"></span></div>
-      <div class="qfoot"><span class="qsub">resets 05:30</span><span class="qnum">week 61% left</span></div>
+      <div class="meter"><span class="meter-fill" style="width:72%"></span></div>
+      <div class="qfoot"><span class="qsub">resets 10:30 am</span><span class="qnum">week 58% left</span></div>
     </section>
     <section class="qpanel codex">
-      <div class="qhead"><h2 class="caps">Codex</h2><span class="qvalue">60% left</span></div>
-      <div class="meter"><span class="meter-fill" style="width: 60%;"></span></div>
-      <div class="qfoot"><span class="qsub">resets 05:30</span><span class="qnum">week 22% left</span></div>
+      <div class="qhead"><h2 class="caps">Codex</h2><span class="qvalue">86% left</span></div>
+      <div class="meter"><span class="meter-fill" style="width:86%"></span></div>
+      <div class="qfoot"><span class="qsub">resets 12:15 pm</span><span class="qnum">week 79% left</span></div>
     </section>
     <section class="qpanel credit">
-      <div class="qhead"><h2 class="caps">DeepSeek credit</h2><span class="qvalue">$12.40</span></div>
-      <div class="meter"><span class="meter-fill" style="width: 18.4%;"></span></div>
-      <div class="qfoot"><span class="qsub">$1.35 spent today</span><span class="qnum">USD</span></div>
+      <div class="qhead"><h2 class="caps">DeepSeek credit</h2><span class="qvalue">$18.40</span></div>
+      <div class="meter"><span class="meter-fill" style="width:8%"></span></div>
+      <div class="qfoot"><span class="qsub">$1.60 spent today</span><span class="qnum">USD</span></div>
     </section>
   </div>
-  <p id="quota-agents" class="quota-note caps">0 agents running</p>
-
-  <div class="visualiser">
-    <h2 class="caps"><span class="jump-chip" id="visualiser-label">ai-visualizer</span></h2>
-    <span id="visualiser-state" aria-live="polite">stopped</span>
-    <button class="btn" type="button" id="visualiser-action" aria-labelledby="visualiser-action visualiser-label visualiser-state" disabled>Start</button>
+  <p id="quota-agents" class="quota-note caps">3 T3 agents running</p>
+  <div class="service-panels">
+    <div class="visualiser">
+      <h2 class="caps"><a class="jump-chip" id="visualiser-label" role="link" aria-disabled="true">ai-visualizer</a></h2>
+      <span id="visualiser-state" aria-live="polite">running</span>
+      <button class="btn" type="button" id="visualiser-action" disabled
+              aria-labelledby="visualiser-action visualiser-label visualiser-state">Stop</button>
+    </div>
+    <div class="visualiser">
+      <h2 class="caps"><a class="jump-chip" id="vnc-label" role="link" aria-disabled="true">VNC browser</a></h2>
+      <span id="vnc-state" aria-live="polite">stopped</span>
+      <button class="btn" type="button" id="vnc-action" disabled
+              aria-labelledby="vnc-action vnc-label vnc-state">Start</button>
+    </div>
   </div>
-
-  <nav class="jump" aria-label="Jump">
-    <span class="caps">JUMP</span>
-    <span class="jump-chip"><span class="dot6 ok"></span><span>Whiteboard</span></span>
-    <span class="jump-chip"><span class="dot6 ok"></span><span>ai-visualizer</span></span>
-    <span class="jump-chip"><span class="dot6 hollow"></span><span>VNC browser</span></span>
+  <nav class="jump" aria-label="Jump"><span class="caps">JUMP</span>
+    <a class="jump-chip" role="link" aria-disabled="true"><span class="dot6 ok"></span><span>Tide Atlas</span><span class="jump-arrow" aria-hidden="true">↗</span></a>
+    <a class="jump-chip" role="link" aria-disabled="true"><span class="dot6 ok"></span><span>Birch Notes</span><span class="jump-arrow" aria-hidden="true">↗</span></a>
+    <a class="jump-chip" role="link" aria-disabled="true"><span class="dot6 ok"></span><span>Parcel Loom</span><span class="jump-arrow" aria-hidden="true">↗</span></a>
+    <a class="jump-chip" role="link" aria-disabled="true"><span class="dot6 ok"></span><span>Orchard Maps</span><span class="jump-arrow" aria-hidden="true">↗</span></a>
+    <a class="jump-chip" role="link" aria-disabled="true"><span class="dot6 ok"></span><span>Copper Queue</span><span class="jump-arrow" aria-hidden="true">↗</span></a>
   </nav>
-
   <div id="lanes" class="lanes">
     <section class="lane">
       <div class="panel-head"><h2 class="caps">AI</h2><span class="caps">04</span></div>
-      <span class="news-item"><span class="news-title">Open-weight model matches frontier coding benchmarks at a fifth of the size</span><span class="news-meta">Sample feed · 2h</span></span>
-      <span class="news-item"><span class="news-title">Long-context pricing keeps falling as inference chips catch up</span><span class="news-meta">Sample feed · 4h</span></span>
-      <span class="news-item"><span class="news-title">Terminal-first coding agents are quietly becoming the default workflow</span><span class="news-meta">Sample feed · 6h</span></span>
-      <span class="news-item"><span class="news-title">Running a 30B model on a laptop: what actually fits in memory</span><span class="news-meta">Sample feed · 8h</span></span>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">A smaller speech model runs on a single laptop core</span><span class="news-meta">Signal Journal · 18m</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">Testing code assistants on week-old bug reports</span><span class="news-meta">Byte Review · 1h</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">What changes when a search index fits in memory?</span><span class="news-meta">Field Reports · 3h</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">A field guide to evaluating image captions</span><span class="news-meta">Open Bench · 5h</span></a>
     </section>
     <section class="lane">
       <div class="panel-head"><h2 class="caps">Homelab</h2><span class="caps">04</span></div>
-      <span class="news-item"><span class="news-title">A 12W mini PC as a home server: idle draw and real-world throughput</span><span class="news-meta">Sample feed · 3h</span></span>
-      <span class="news-item"><span class="news-title">Backups that survive ransomware: the 3-2-1 rule with one offline copy</span><span class="news-meta">Sample feed · 5h</span></span>
-      <span class="news-item"><span class="news-title">Self-hosted dashboards in 2026: wireguard, DNS and reverse proxies</span><span class="news-meta">Sample feed · 7h</span></span>
-      <span class="news-item"><span class="news-title">NVMe endurance tests: consumer drives after two years of writes</span><span class="news-meta">Sample feed · 9h</span></span>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">Building a quiet six-bay NAS for a bookshelf</span><span class="news-meta">Signal Journal · 18m</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">A weekend migration from Wi-Fi to wired backhaul</span><span class="news-meta">Byte Review · 1h</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">How much power does an idle mini PC draw?</span><span class="news-meta">Field Reports · 3h</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">Restoring a photo library from cold storage</span><span class="news-meta">Open Bench · 5h</span></a>
+    </section>
+    <section class="lane">
+      <div class="panel-head"><h2 class="caps">Data</h2><span class="caps">04</span></div>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">Querying a decade of transit trips with DuckDB</span><span class="news-meta">Signal Journal · 18m</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">A better way to partition hourly sensor readings</span><span class="news-meta">Byte Review · 1h</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">When a CSV import loses the leading zeros</span><span class="news-meta">Field Reports · 3h</span></a>
+      <a class="news-item" role="link" aria-disabled="true"><span class="news-title">Mapping gaps in public weather records</span><span class="news-meta">Open Bench · 5h</span></a>
     </section>
   </div>
-
   <div class="recent">
-    <div class="panel-head"><h2 class="caps">Recent work</h2><span id="recent-sum" class="caps">sample of 8 · 2 repos · 7d</span></div>
+    <div class="panel-head"><h2 class="caps">Recent work</h2><span id="recent-sum" class="caps">sample of 6 · 3 repos · 7d</span></div>
     <ol id="recent" class="recent-list">
       <li class="commit-group">
-        <div class="group-head"><span class="group-name">grainline</span><span class="group-count"> · 4 commits</span></div>
+        <div class="group-head"><span class="group-name">Tide Atlas</span><span class="group-count"> · 2 commits</span></div>
         <ul class="group-commits">
-          <li class="commit"><span class="commit-line">v22 - fix timezone drift in the nightly scheduler</span><time class="commit-date" datetime="2026-12-17">Dec 17</time></li>
-          <li class="commit"><span class="commit-line">tighten retry backoff on flaky uploads</span><time class="commit-date" datetime="2026-12-16">Dec 16</time></li>
-          <li class="commit"><span class="commit-line">split the parser and add golden-file tests</span><time class="commit-date" datetime="2026-12-15">Dec 15</time></li>
+          <li class="commit"><span class="commit-line"><span class="cc">feat:</span> pin tide stations on the map</span><time class="commit-date" datetime="2026-06-18">Jun 18</time></li>
+          <li class="commit"><span class="commit-line"><span class="cc">fix:</span> align hourly forecast labels</span><time class="commit-date" datetime="2026-06-17">Jun 17</time></li>
         </ul>
       </li>
       <li class="commit-group">
-        <div class="group-head"><span class="group-name">northbeam</span><span class="group-count"> · 4 commits</span></div>
+        <div class="group-head"><span class="group-name">Birch Notes</span><span class="group-count"> · 2 commits</span></div>
         <ul class="group-commits">
-          <li class="commit"><span class="commit-line">add dark palette and keyboard shortcuts</span><time class="commit-date" datetime="2026-12-17">Dec 17</time></li>
-          <li class="commit"><span class="commit-line">cache the feed index between runs</span><time class="commit-date" datetime="2026-12-15">Dec 15</time></li>
-          <li class="commit"><span class="commit-line">docs: quickstart and config reference</span><time class="commit-date" datetime="2026-12-14">Dec 14</time></li>
+          <li class="commit"><span class="commit-line"><span class="cc">feat:</span> filter notes by tag</span><time class="commit-date" datetime="2026-06-18">Jun 18</time></li>
+          <li class="commit"><span class="commit-line"><span class="cc">fix:</span> preserve line breaks on paste</span><time class="commit-date" datetime="2026-06-17">Jun 17</time></li>
+        </ul>
+      </li>
+      <li class="commit-group">
+        <div class="group-head"><span class="group-name">Parcel Loom</span><span class="group-count"> · 2 commits</span></div>
+        <ul class="group-commits">
+          <li class="commit"><span class="commit-line"><span class="cc">feat:</span> add a printable packing list</span><time class="commit-date" datetime="2026-06-18">Jun 18</time></li>
+          <li class="commit"><span class="commit-line"><span class="cc">fix:</span> skip duplicate tracking events</span><time class="commit-date" datetime="2026-06-17">Jun 17</time></li>
         </ul>
       </li>
     </ol>
+    <p id="recent-more" class="recent-more"></p>
   </div>
-
-  <p class="proj-line"><span id="proj-line">12 projects · <span>6 live</span> →</span></p>
-  <p class="quota-note caps" style="margin-top:26px">Sample data · demo homepage · Akash Appari</p>
-</section>
-
-<script>
-(function () {
-  var clocks = [].slice.call(document.querySelectorAll('.clock'));
-  function pad(n) { return (n < 10 ? '0' : '') + n; }
-  function tick() {
-    var now = new Date();
-    clocks.forEach(function (c) {
-      var zone = c.getAttribute('data-zone');
-      var parts = {};
-      new Intl.DateTimeFormat('en-GB', { timeZone: zone, hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).formatToParts(now).forEach(function (p) { parts[p.type] = p.value; });
-      c.querySelector('.clock-hm').textContent = parts.hour + ':' + parts.minute;
-      c.querySelector('.clock-s').textContent = ':' + parts.second;
-      c.querySelector('.clock-date').textContent = new Intl.DateTimeFormat('en-GB', { timeZone: zone, weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }).format(now) + (c.getAttribute('data-ahead') || '');
-    });
-  }
-  tick();
-  setInterval(tick, 1000);
-})();
-</script>
+  <p class="proj-line"><a id="proj-line" role="link" aria-disabled="true">24 projects · 8 live · 0 broken →</a></p>
+</main>
+<footer class="muted" id="build-version">Sample data · <a href="old/">Previous demo</a></footer>
 </body>
 </html>
