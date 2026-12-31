@@ -1,5 +1,0 @@
-{
-  "uptime_s": 140000,
-  "cpu": {"model": "Workbench CPU", "cores": 6, "pct": 38, "per_core": [48, 30, 28, 23, 55, 44]},
-  "disk": [{"mount": "C:/", "used_b": 320000000000, "total_b": 500000000000, "pct": 64}]
-}

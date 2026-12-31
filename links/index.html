@@ -2,18 +2,12 @@
 <html lang="en">
 <head>
 <meta name="theme-color" content="#070c18">
-<link rel="apple-touch-icon" href="/static/icon-192.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>akash-dash · Links</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="/static/app.css">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'none'; form-action 'none'; base-uri 'none'">
-<script src="/sample.js"></script>
-<script src="/static/shared.js" defer></script>
-<script src="/static/links-core.js" defer></script>
-<script src="/static/links.js" defer></script>
+<link rel="stylesheet" href="../app.css">
 </head>
 <body>
   <div class="backdrop" aria-hidden="true">
@@ -119,46 +113,40 @@
   </div>
 
     <nav class="nav-rail" aria-label="Pages">
-    <a class="nav-btn" href="/">Home</a>
-    <a class="nav-btn" href="/projects">Projects</a>
-    <a class="nav-btn" href="/threads">Threads</a>
-    <a class="nav-btn" href="/wiki">Wiki</a>
-    <a class="nav-btn" href="/server">Server</a>
-    <a class="nav-btn" href="/lights">Lights</a>
-    <a class="nav-btn" href="/links" aria-current="page">Links</a>
-    <a class="nav-btn" href="/terminal">Terminal</a>
+    <a class="nav-btn" href="../" aria-label="Home" title="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-7v-7h-4v7H3z"/></svg><span class="rail-label" aria-hidden="true">Home</span></a>
+    <a class="nav-btn" href="../projects/" aria-label="Projects" title="Projects"><svg viewBox="0 0 24 24"><path d="M3 5h7l2 3h9v12H3z"/></svg><span class="rail-label" aria-hidden="true">Projects</span></a>
+    <a class="nav-btn" href="../threads/" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg><span class="rail-label" aria-hidden="true">Threads</span></a>
+    <a class="nav-btn" href="../wiki/" aria-label="Wiki" title="Wiki"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg><span class="rail-label" aria-hidden="true">Wiki</span></a>
+    <a class="nav-btn" href="../server/" aria-label="Server" title="Server"><svg viewBox="0 0 24 24"><path d="M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1"/></svg><span class="rail-label" aria-hidden="true">Server</span></a>
+    <a class="nav-btn" href="../lights/" aria-label="Lights" title="Lights"><svg viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg><span class="rail-label" aria-hidden="true">Lights</span></a>
+    <a class="nav-btn active" href="../links/" aria-current="page" aria-label="Links" title="Links"><svg viewBox="0 0 24 24"><path d="M10 14l4-4M8 10l-4 4a4 4 0 0 0 6 6l4-4M16 14l4-4a4 4 0 0 0-6-6l-4 4"/></svg><span class="rail-label" aria-hidden="true">Links</span></a>
+    <a class="nav-btn" href="../terminal/" aria-label="Terminal" title="Terminal"><svg viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M13 18h7"/></svg><span class="rail-label" aria-hidden="true">Terminal</span></a>
     </nav>
 
 <header class="tabbar">
-  <a class="brand" href="/">akash-dash</a>
-  <span id="sample" class="caps" style="align-self:center" title="Sample data only. Changes are disabled.">SAMPLE DATA</span><span id="sys" class="sys" role="status" title="from /api/status"><span class="dot6"></span><span>checking</span></span>
+  <a class="brand" href="../">akash-dash</a>
+  <span id="sys" class="sys" role="status"><span class="dot6 ok"></span><span>Sample data</span></span>
 </header>
 
-<div class="searchbar">
-  <label class="search">
-    <span class="sr-only">Search links</span>
-    <input id="q" type="search" placeholder="Search url, name, what, why…" autocomplete="off" spellcheck="false">
-    <kbd aria-hidden="true">/</kbd>
-  </label>
-  <label class="sortby"><span class="caps">Sort</span>
-    <select id="sort">
-      <option value="new">Newest</option><option value="old">Oldest</option>
-      <option value="theme">Theme</option><option value="verdict">Verdict</option>
-    </select>
-  </label>
-</div>
-
-<div class="lfilters">
-  <div id="f-v" class="lchips" role="group" aria-label="Verdict"></div>
-  <div id="f-t" class="lchips" role="group" aria-label="Theme"></div>
-  <div id="f-tag" class="lchips" role="group" aria-label="Adoption and top tags"></div>
-</div>
-
-<main class="lmain" aria-label="Links">
-  <p id="empty" class="empty">loading /api/links…</p>
-  <ul id="rows" class="lrows"></ul>
+<main class="srv ">
+  <h1>Links</h1>
+  <div class="lrow"><time class="ldate">2026-06-17</time><span class="ldot live"></span>
+    <span class="llabel">Drawing contours with SVG</span><span class="lwhat">atlas.example</span></div>
+  <div class="lrow"><time class="ldate">2026-06-16</time><span class="ldot live"></span>
+    <span class="llabel">A pocket guide to bookbinding</span><span class="lwhat">folio.example</span></div>
+  <div class="lrow"><time class="ldate">2026-06-15</time><span class="ldot live"></span>
+    <span class="llabel">Building a notebook scanner</span><span class="lwhat">field.example</span></div>
+  <div class="lrow"><time class="ldate">2026-06-14</time><span class="ldot live"></span>
+    <span class="llabel">Small fonts for narrow screens</span><span class="lwhat">type.example</span></div>
+  <div class="lrow"><time class="ldate">2026-06-13</time><span class="ldot live"></span>
+    <span class="llabel">The colours of sea glass</span><span class="lwhat">shore.example</span></div>
+  <div class="lrow"><time class="ldate">2026-06-12</time><span class="ldot live"></span>
+    <span class="llabel">A folding map for every trail</span><span class="lwhat">atlas.example</span></div>
+  <div class="lrow"><time class="ldate">2026-06-11</time><span class="ldot live"></span>
+    <span class="llabel">Letterpress on recycled paper</span><span class="lwhat">folio.example</span></div>
+  <div class="lrow"><time class="ldate">2026-06-10</time><span class="ldot live"></span>
+    <span class="llabel">Measuring light in the orchard</span><span class="lwhat">field.example</span></div>
 </main>
-
-<footer class="foot"><span id="foot" aria-live="polite">–</span></footer>
+<footer class="muted" id="build-version">Sample data · <a href="../old/">Previous demo</a></footer>
 </body>
 </html>
